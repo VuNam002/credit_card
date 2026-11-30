@@ -5,6 +5,7 @@ from models.HistGradientBoostingClassifier import build_hist_gradient_boosting
 from models.LogisticRegression import build_logistic_regression
 from models.RandomForestClassifier import build_random_forest
 from models.svm import build_svm
+from models.XGBoost import build_xgboost
 from utils.artifacts import (
     build_run_info,
     create_run_dir,
@@ -26,7 +27,8 @@ MODEL = {
     "random_forest": build_random_forest,
     "logistic_regression": build_logistic_regression,
     "svm": build_svm,
-    "hist_gradient_boosting": build_hist_gradient_boosting
+    "hist_gradient_boosting": build_hist_gradient_boosting,
+    "xgboost": build_xgboost,
 }
 
 PARAM_GRID = {
@@ -44,7 +46,12 @@ PARAM_GRID = {
         "clf__max_depth": [2,3],
         "clf__min_samples_leaf": [20,100],
         "clf__l2_regularization": [0.0, 1.0],
-    }
+    },
+    "xgboost": {
+        "clf__max_depth": [3, 5],
+        "clf__min_child_weight": [1, 5],
+        "clf__subsample": [0.8, 1.0],
+    },
 }
 
 
