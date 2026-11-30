@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-11-25T18:55:44",
+  "data_path": "D:\\Data_S\\credit_card\\data\\credit_card_fraud_2026.csv",
+  "n_rows": 20000,
+  "n_cols": 26,
+  "python": "3.11.4",
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "params": {
+    "test_size": 0.2,
+    "val_size": 0.2,
+    "random_state": 42,
+    "models": [
+      "random_forest",
+      "logistic_regression",
+      "svm",
+      "hist_gradient_boosting"
+    ]
+  }
+}
